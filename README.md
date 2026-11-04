@@ -1098,7 +1098,7 @@ h2#quick-navigation {
         <div class="wil-card-meta">
           <div class="wil-meta-pill">
             <span class="wil-meta-label">Status</span>
-            <span class="wil-meta-value">Ongoing</span>
+            <span class="wil-meta-value">Done</span>
           </div>
           <div class="wil-meta-pill">
             <span class="wil-meta-label">Platform</span>
@@ -1137,11 +1137,11 @@ h2#quick-navigation {
           </div>
           <div class="wil-meta-pill">
             <span class="wil-meta-label">Platform</span>
-            <span class="wil-meta-value">Web</span>
+            <span class="wil-meta-value">Mobile</span>
           </div>
           <div class="wil-meta-pill">
             <span class="wil-meta-label">Stack</span>
-            <span class="wil-meta-value">React · TypeScript · Firebase</span>
+            <span class="wil-meta-value">React · TypeScript · Supabase</span>
           </div>
         </div>
         <ul class="cv-list">
