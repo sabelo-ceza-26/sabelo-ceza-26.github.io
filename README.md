@@ -2817,6 +2817,20 @@ h1.charter-title-lg {
   margin-bottom: 0;
 }
 
+.wil-sprint-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0 auto 16px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+}
+
+.wil-sprint-image:last-child {
+  margin-bottom: 0;
+}
+
 @media (max-width: 640px) {
   .wil-doc-section,
   .wil-pdf-card {
@@ -2897,10 +2911,6 @@ h1.charter-title-lg {
 </div>
 
 <div class="wil-inline-docs">
-  <div class="wil-inline-heading"><strong>Everything is shown on this page.</strong> All project documents and PDF pages are included below. Scroll down to read them without opening any links.</div>
-
-<h3 class="wil-project-title">ATKV · All Documents and PDFs</h3>
-
 <section class="wil-doc-section" id="atkv-01-agile-team-charter">
   <span class="wil-doc-section-label">ATKV · 01 · Agile Team Charter</span>
 <div class="charter-card">
@@ -5472,7 +5482,6 @@ h1.charter-title-lg {
 </div>
 </section>
 
-<h3 class="wil-project-title">Laundry Pickup Pro · All Documents and PDFs</h3>
 
 <section class="wil-doc-section" id="laundry-01-agile-team-charter">
   <span class="wil-doc-section-label">LAUNDRY · 01 · Agile Team Charter</span>
@@ -6866,6 +6875,13 @@ h1.charter-title-lg {
 
 <div class="charter-card">
   <div class="charter-card-content">
+    <img class="wil-sprint-image" src="./assets/Image%203.png" alt="Laundry Pickup Pro product backlog screenshot 3" loading="lazy">
+    <img class="wil-sprint-image" src="./assets/Image%204.png" alt="Laundry Pickup Pro product backlog screenshot 4" loading="lazy">
+  </div>
+</div>
+
+<div class="charter-card">
+  <div class="charter-card-content">
     <div class="charter-header">
       <div class="charter-title-group">
         <span class="charter-subtitle">Laundry Pickup Pro</span>
@@ -7305,6 +7321,13 @@ h1.charter-title-lg {
         <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24" stroke-width="1.8" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 12h16.5m-16.5 3.75h16.5M3.75 19.5h16.5M5.625 4.5h12.75a1.875 1.875 0 010 3.75H5.625a1.875 1.875 0 010-3.75z"/></svg>
       </div>
     </div>
+  </div>
+</div>
+
+<div class="charter-card">
+  <div class="charter-card-content">
+    <img class="wil-sprint-image" src="./assets/Image%201.png" alt="Laundry Pickup Pro sprint backlog screenshot 1" loading="lazy">
+    <img class="wil-sprint-image" src="./assets/image%202.png" alt="Laundry Pickup Pro sprint backlog screenshot 2" loading="lazy">
   </div>
 </div>
 
@@ -8733,13 +8756,6 @@ h1.charter-title-lg {
 </tbody>
 </table>
 </div>
-<ul class="charter-tasks">
-<li><span>Agile Logbook - 14–17 July 2026</span></li>
-<li><span>Agile Logbook - 21–24 July 2026</span></li>
-<li><span>Agile Logbook - 28–31 July 2026</span></li>
-<li><span>Agile Logbook - 4–7 August 2026</span></li>
-<li><span>Agile Logbook - 11–14 August 2026</span></li>
-</ul>
     </div>
   </div>
 </div>
@@ -8788,10 +8804,6 @@ h1.charter-title-lg {
 </section>
 
 <div class="wil-pdf-card">
-  <div class="wil-pdf-head">
-    <p class="wil-pdf-title">Laundry Pickup Pro · Agile Logbook: 14–17 July 2026</p>
-    <span class="wil-pdf-pages">Scroll inside the document</span>
-  </div>
   <div class="wil-pdf-scroll" tabindex="0">
     <img class="wil-pdf-page" src="./assets/pdf-pages/laundry-logbook-14-17-july-2026/page-01.jpg" alt="Laundry Pickup Pro · Agile Logbook: 14–17 July 2026 - page 1" loading="lazy">
     <img class="wil-pdf-page" src="./assets/pdf-pages/laundry-logbook-14-17-july-2026/page-02.jpg" alt="Laundry Pickup Pro · Agile Logbook: 14–17 July 2026 - page 2" loading="lazy">
@@ -8802,10 +8814,6 @@ h1.charter-title-lg {
 </div>
 
 <div class="wil-pdf-card">
-  <div class="wil-pdf-head">
-    <p class="wil-pdf-title">Laundry Pickup Pro · Agile Logbook: 21–24 July 2026</p>
-    <span class="wil-pdf-pages">Scroll inside the document</span>
-  </div>
   <div class="wil-pdf-scroll" tabindex="0">
     <img class="wil-pdf-page" src="./assets/pdf-pages/laundry-logbook-21-24-july-2026/page-01.jpg" alt="Laundry Pickup Pro · Agile Logbook: 21–24 July 2026 - page 1" loading="lazy">
     <img class="wil-pdf-page" src="./assets/pdf-pages/laundry-logbook-21-24-july-2026/page-02.jpg" alt="Laundry Pickup Pro · Agile Logbook: 21–24 July 2026 - page 2" loading="lazy">
@@ -8816,10 +8824,6 @@ h1.charter-title-lg {
 </div>
 
 <div class="wil-pdf-card">
-  <div class="wil-pdf-head">
-    <p class="wil-pdf-title">Laundry Pickup Pro · Agile Logbook: 28–31 July 2026</p>
-    <span class="wil-pdf-pages">Scroll inside the document</span>
-  </div>
   <div class="wil-pdf-scroll" tabindex="0">
     <img class="wil-pdf-page" src="./assets/pdf-pages/laundry-logbook-28-31-july-2026/page-01.jpg" alt="Laundry Pickup Pro · Agile Logbook: 28–31 July 2026 - page 1" loading="lazy">
     <img class="wil-pdf-page" src="./assets/pdf-pages/laundry-logbook-28-31-july-2026/page-02.jpg" alt="Laundry Pickup Pro · Agile Logbook: 28–31 July 2026 - page 2" loading="lazy">
@@ -8830,10 +8834,6 @@ h1.charter-title-lg {
 </div>
 
 <div class="wil-pdf-card">
-  <div class="wil-pdf-head">
-    <p class="wil-pdf-title">Laundry Pickup Pro · Agile Logbook: 4–7 August 2026</p>
-    <span class="wil-pdf-pages">Scroll inside the document</span>
-  </div>
   <div class="wil-pdf-scroll" tabindex="0">
     <img class="wil-pdf-page" src="./assets/pdf-pages/laundry-logbook-04-07-august-2026/page-01.jpg" alt="Laundry Pickup Pro · Agile Logbook: 4–7 August 2026 - page 1" loading="lazy">
     <img class="wil-pdf-page" src="./assets/pdf-pages/laundry-logbook-04-07-august-2026/page-02.jpg" alt="Laundry Pickup Pro · Agile Logbook: 4–7 August 2026 - page 2" loading="lazy">
@@ -8844,10 +8844,6 @@ h1.charter-title-lg {
 </div>
 
 <div class="wil-pdf-card">
-  <div class="wil-pdf-head">
-    <p class="wil-pdf-title">Laundry Pickup Pro · Agile Logbook: 11–14 August 2026</p>
-    <span class="wil-pdf-pages">Scroll inside the document</span>
-  </div>
   <div class="wil-pdf-scroll" tabindex="0">
     <img class="wil-pdf-page" src="./assets/pdf-pages/laundry-logbook-11-14-august-2026/page-01.jpg" alt="Laundry Pickup Pro · Agile Logbook: 11–14 August 2026 - page 1" loading="lazy">
     <img class="wil-pdf-page" src="./assets/pdf-pages/laundry-logbook-11-14-august-2026/page-02.jpg" alt="Laundry Pickup Pro · Agile Logbook: 11–14 August 2026 - page 2" loading="lazy">
